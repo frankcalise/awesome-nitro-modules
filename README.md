@@ -44,6 +44,7 @@ A collection of published or works in progress Nitro Modules and any additional 
 - [react-native-nitro-gradients](https://github.com/Swami-Laxmikant/react-native-nitro-gradients)
 - [react-native-nitro-cookies](https://github.com/l2hyunwoo/react-native-nitro-cookies)
 - [react-native-nitro-image-playground](https://github.com/plahteenlahti/react-native-nitro-image-playground)
+- [react-native-spritestudio](https://github.com/cri-middleware/SSPlayerForReactNative)
 
 ## Work In Progress
 
